@@ -38,3 +38,5 @@ jobs:
       - name: Deploy website
         id: deployment
         uses: actions/deploy-pages@v4
+
+# Re-deploy on every main branch update.
