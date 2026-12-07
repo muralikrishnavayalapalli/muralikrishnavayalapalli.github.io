@@ -3,3 +3,22 @@
 .skill-group{margin:0 0 15px}.skill-group h3{font-size:11px;font-weight:600;color:#e2e8f0;margin:0 0 7px}.credential{display:flex;flex-direction:column;gap:3px;padding:10px 12px;background:#1e293b;border:1px solid #334155;border-radius:10px}.credential b{font-size:12px;color:#f8fafc}.credential span{font-size:11px;color:#93c5fd}
 
 .project-optional{border-style:dashed;background:#fbfdff}.project-optional .project-kicker{color:#64748b}
+
+/* Project cards keep actions aligned and content readable across uneven card heights. */
+.project{display:flex;flex-direction:column;min-width:0}
+.project .tags{line-height:1.55;overflow-wrap:anywhere}
+.project ul{margin-top:10px}
+.project-links{margin-top:auto;padding-top:14px}
+.project-optional{background:#fbfdff;border-style:dashed}
+@media(max-width:850px){
+  .sidebar section{margin:20px 0}
+  .skill-group{margin-bottom:12px}
+  .content section{margin:22px 0}
+}
+@media(max-width:480px){
+  .profile h1{font-size:22px}
+  .content h2{font-size:19px}
+  .project{padding:16px}
+  .project-featured{padding:18px}
+  .tags{font-size:10.5px}
+}
